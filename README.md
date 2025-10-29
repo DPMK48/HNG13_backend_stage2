@@ -21,7 +21,7 @@ Create a `.env` file in the project root:
 
 ```bash
 # Railway PostgreSQL connection URL (or any PostgreSQL connection string)
-DATABASE_URL=postgresql://user:password@host:port/database
+DATABASE_URL=postgresql://postgres:PRbTVfNKsqaENFywbDiNhaACfziJvLvn@switchyard.proxy.rlwy.net:16222/railway
 
 # Server port (optional, defaults to 3000)
 PORT=3000
@@ -222,20 +222,20 @@ After deployment, run these commands to verify:
 
 ```bash
 # Check status (should show 0 countries initially)
-curl https://your-domain.com/status
+curl https://hng13backendstage2-production.up.railway.app/status
 
 # Refresh data
-curl -X POST https://your-domain.com/countries/refresh
+curl -X POST https://hng13backendstage2-production.up.railway.app/countries/refresh
 
 # Verify status updated
-curl https://your-domain.com/status
+curl https://hng13backendstage2-production.up.railway.app/status
 
 # Get African countries
-curl 'https://your-domain.com/countries?region=Africa'
+curl 'https://hng13backendstage2-production.up.railway.app/countries?region=Africa'
 
 # Get specific country
-curl https://your-domain.com/countries/Ghana
+curl https://hng13backendstage2-production.up.railway.app/countries/Ghana
 
 # Download summary image
-curl https://your-domain.com/countries/image --output summary.png
+curl https://hng13backendstage2-production.up.railway.app/countries/image --output summary.png
 ```
